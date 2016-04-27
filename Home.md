@@ -1,6 +1,7 @@
 Welcome to the StirlingEngine wiki!
 
 **Stanimir Vasilev**
+
 Цялостна редакция на правописа, пунктоацията, форматирането и стила на писане на статията
 
 **Stanislav Diamandiev**
