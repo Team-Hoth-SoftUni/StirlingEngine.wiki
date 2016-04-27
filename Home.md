@@ -51,6 +51,7 @@ Welcome to the StirlingEngine wiki!
 
 
 **Ivaylo Yotov**
+
 Превод, форматиране и поставяне на референции на част от статията:
 
 3 Функционалност
