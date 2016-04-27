@@ -1,18 +1,26 @@
 Welcome to the StirlingEngine wiki!
 
-Stanimir Vasilev
+**Stanimir Vasilev**
+Цялостна редакция на правописа, пунктоацията, форматирането и стила на писане на статията
+
+**Stanislav Diamandiev**
 
 
-Stanislav Diamandiev
+**Momchil Iliev**
+Превод, форматиране и поставяне на референции на част от статията:
+
+6	Анализ
+6.1	Сравнение с двигатели с вътрешно горене
+6.2	Предимства
+6.3	Недостатъци
+6.3.1	Въпроси, свързани с размера и стойността
+6.3.2	Въпроси, свързани с мощността и въртящия момент
+6.4	Въпроси, свързани с избора на газ
+
+**Iova Dineva**
 
 
-Momchil Iliev
+**Angel Stoev**
 
 
-Iova Dineva
-
-
-Angel Stoev
-
-
-Ivaylo Yotov
+**Ivaylo Yotov**
