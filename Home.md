@@ -8,7 +8,7 @@ Welcome to the StirlingEngine wiki!
 
 
 
-**iozzilina (Iova Dineva) **
+**iozzilina (Iova Dineva)**
 
 Превод, форматиране и поставяне на референции на част от статията:
 
